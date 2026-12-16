@@ -436,3 +436,14 @@ body {
         font-size: 0.8rem;
     }
 }
+
+.imagem-projeto {
+    width: 100%;
+    max-width: 500px;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 10px;
+}
