@@ -447,3 +447,33 @@ body {
     margin: 0 auto 18px;
     border-radius: 10px;
 }
+
+/* Ícones das redes sociais */
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.redes-sociais a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.redes-sociais img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.redes-sociais a:hover {
+    transform: translateY(-4px);
+}
